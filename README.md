@@ -1,3 +1,23 @@
+# TTC Transit Delay Classification
+
+## Problem
+
+Classify Toronto bus trips as delayed or on time using historical operational data.
+
+## Approach
+
+Engineer route, direction, and time features and compare classifiers using a notebook split.
+
+## Results
+
+The notebook records **0.998 F1** for Random Forest in its current split. Some features use dataset-wide summaries or observed delay information, so the score should be reassessed with a time-based split and features available at prediction time.
+
+![Saved Random Forest feature-importance plot from the transit notebook.](docs/project-output.png)
+
+*Saved Random Forest feature-importance plot from the transit notebook.*
+
+## Project notes
+
 TTC Transit Delay Classification with Real-Time Data Insights
 Overview
 
